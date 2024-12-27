@@ -2,11 +2,19 @@
 
 `python -m venv venv`
 
+Windows: `venv\\Scripts\\activate`
+
+### Search the path:
+
+You need to search the path when is the virtual environment created and you need to activate.
+
 ### Active the environment:
 
 Windows: `venv\\Scripts\\activate`
-
 Linux/Mac: `source venv/bin/activate`
+
+![image](https://github.com/user-attachments/assets/ceaeba54-c415-45b1-931b-51faee3736f4)
+
 
 Note: if you have an error similar like this:
 
